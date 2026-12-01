@@ -1,0 +1,1 @@
+v2.0.0 [BUG-114]: Fridge light fixed. Contents still expire quietly behind the oat milk from March.
